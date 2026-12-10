@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  background-image: url('bg1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  color: black;
+  font-family: Verdana;
+  font-family: 'DotGothic16', monospace;
+
+}
+.container {
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+}
+
+.lsrf_icon {
+    width: 300px;
+    height: auto;
+}
+
+.aespa_icon {
+    width: 300px;
+    height: auto;
+}
+
+.illit_icon {
+    width: 300px;
+    height: auto;
+}
+
+.maincontainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.groupcontainer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.lsrfbutton {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.aespabutton {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.illitbutton {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
