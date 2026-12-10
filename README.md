@@ -50,6 +50,6 @@ Learn fandom names, fandom culture, inside jokes, terminology, and community bas
 
 ## Made With Love ♡
 
-Created by a fan, for fans.
+Created by an ENGENE, for all fans🩷
 
 Welcome to the universe. 🌌
