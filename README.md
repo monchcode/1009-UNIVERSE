@@ -1,50 +1,55 @@
-# 1009 UNIVERSE
+# 1009 Universe ✦
 
-A dedicated fan-made website for the k-pop group ENHYPEN and the fandom ENGENE.
+Welcome to 1009 Universe!
 
-## About
+A fan-made website designed to help new and existing K-pop fans explore groups, discover music, understand lore, learn fandom basics, and find information all in one place.
 
-1009 UNIVERSE is a fanbase website created to bring ENGENEs together in one big community. The site provides updates, information, media archives, achievements, and resources for both new and longtime fans.
+Whether you're becoming an ENGENE, STAY, ARMY, GLLIT, MY, or FEARNOT, 1009 Universe is here to help guide you through your journey.
 
-Whether you're discovering ENHYPEN for the first time or you've been here since I-LAND, this website can be a reliable and enjoyable space for staying connected with the group and the fandom.
+## Featured Groups
 
-## Features
+✦ ENHYPEN  
+✦ Stray Kids  
+✦ BTS  
+✦ ILLIT  
+✦ aespa  
+✦ LE SSERAFIM
 
-- Latest ENHYPEN news and updates
-- Member profiles and information
-- ENHYPEN achievements and milestones
-- Music and discography 
-- Photos, videos, and media content
-- Guides for Baby ENGENEs
-- Events and comeback information
-- Community resources and fan projects
+More groups may be added in the future.
 
-## Sections
+## What You'll Find
 
-### News
-Stay updated with the latest announcements, schedules, releases, and activities.
+### Beginner Guides
+Everything a new fan needs to know before joining a fandom.
 
-### Members
-Learn more about Jungwon, Heeseung (now recognized as a soloist with the name EVAN) , Jay, Jake, Sunghoon, Sunoo, and Ni-ki.
+### Member Profiles
+Learn about each member, their roles, positions, and personalities.
 
-### Baby ENGENE Guide
-A beginner-friendly section for new fans, including member introductions, streaming guides, and helpful resources.
+### Music & Discography
+Explore albums, title tracks, B-sides, and recommendations for where to start listening.
+
+### Lore & Storylines
+Discover the universes, storylines, theories, characters, and concepts connected to each group's music, videos, and content.
 
 ### Achievements
-A collection of awards, chart records, career milestones, and memorable accomplishments both for the group and the fandom.
+Explore important milestones, awards, records, and career accomplishments.
 
-### Media
-Browse photos, videos, interviews, and other ENHYPEN content.
+### Content & Media
+Find variety shows, interviews, performances, official content, and recommended videos for new fans.
 
-### Music
-Explore albums, singles, soundtracks, and the group's complete discography.
+### Fandom Information
+Learn fandom names, fandom culture, inside jokes, terminology, and community basics.
+
+## Mission
+
+1009 Universe aims to make K-pop more accessible and less overwhelming by providing organized, beginner-friendly information in a welcoming environment. Our goal is to help fans learn about their favorite groups and feel at home within their fandoms.
 
 ## Disclaimer
 
-This website is a fan-made project and is not affiliated with BELIFT LAB, HYBE, or ENHYPEN. All rights to official content belong to their respective owners.
+1009 Universe is an unofficial fan-made project and is not affiliated with HYBE, JYP Entertainment, SM Entertainment, BELIFT LAB, SOURCE MUSIC, BIGHIT MUSIC, BTS, Stray Kids, ENHYPEN, ILLIT, aespa, or LE SSERAFIM.
 
-## Made With Love
+## Made With Love ♡
 
-Created by an ENGENE, for ENGENES. 🧡
+Created by a fan, for fans.
 
-CONNECTED BY FATE
+Welcome to the universe. 🌌
