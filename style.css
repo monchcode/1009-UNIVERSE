@@ -1,6 +1,6 @@
 body {
   margin: 0;
-  background-image: url('bg1.jpg');
+  background-image: url('main page/bg1.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -125,30 +125,48 @@ li a {
 }
 
 main {
-    max-width: 1000px;
+    max-width: 1500px;
     margin: 62px auto;
+}
+
+.home-layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr) 240px;
+    gap: 20px;
+    align-items: start;
+}
+
+.left-box {
+    grid-column: 1 / 2;
+    min-width: 0;
+    min-height: 180px;
+    margin: 0px 0;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #eaeff7;
+    border: 2px solid black;
 }
 
 .maincontainer {
     display: grid;
+    grid-column: 2 / 3;
     grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
     gap: 10px;
     background-color: #f1b8d9;
 }
 
 .mainlogo {
-    grid-row: 1 / 3;
+    grid-row: 1 / 2;
     grid-column: 1 / 2;
     width: 320px;
     max-width: 100%;
     box-sizing: border-box;
     padding: 10px;
-    margin: 17px;
-    
+    margin: 17px 0;
 }
 
 .maintext {
-    grid-row: 1 / 3;
+    grid-row: 1 / 2;
     grid-column: 2 / 3;
     min-width: 0;
     margin: 27px;
@@ -174,6 +192,20 @@ h1 {
 .dropmenu:hover {
     background-color: #eaeff7;
 }
+
+.updates {
+    grid-column: 3 / 4;
+    min-width: 0;
+    margin: 0px 0;
+    padding: 20px;
+    background-color: #eaeff7;
+    border: 2px solid black;
+}
+
+/* updates frame */
+
+
+
 footer {
   background-color: #9ec0eb;
   text-align: center;
