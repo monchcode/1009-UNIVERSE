@@ -1,6 +1,18 @@
+@font-face {
+    font-family: 'enhatitle';
+    src: url('enha%20main/Oceanside%20Typewriter.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'enhatext';
+    src: url('enha%20main/KIN668.TTF') format('truetype');
+}
+html {
+    cursor: url("enha%20main/enhacursor1-32.png") 16 16, auto;
+}
+
 body {
   margin: 0;
-  background-image: url('main page/bg1.jpg');
+  background-image: url("enha%20main/enha%20main.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -10,7 +22,7 @@ body {
   font-family: 'DotGothic16', monospace;
 
 }
-.container {
+.maincontainer {
     max-width: 1000px;
     display: flex;
     flex-direction: column;
@@ -20,10 +32,10 @@ header, nav, main, footer {
     border:solid 2px black;
 }
 
-nav {
-    height: max-content;
+header {
+    height: 50px;
     margin-top: 0;
-    background-color: #9ec0eb;
+    background-color: #4e080a;
        border: solid 2px black;
        position: sticky;
        top: 0;
@@ -32,101 +44,28 @@ nav {
     
 }
 
+.headercontainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
 nav a:link,
 nav a:visited {
     color: black;
 }
 
-ul {
-    display: flex;
-    list-style: none;
-    gap: 15px;
-    align-items: center;
-    justify-content: center;
-    float: right;
-    padding-right: 70px;
-}
 .navlogo {
     position:relative;
-}
-
-li a {
-  display: block;
-  width: 100%;
-  box-sizing: border-box; 
-  padding: 12px 16px;
-  text-decoration: none;
-  white-space: nowrap; 
-}
-
-
-.button > li {
-    position: relative;
-}
-
-.dropdown-menu {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    flex-direction: column;
-    align-items: flex-start;
-    min-width: max-content;
-    margin: 0;
-    padding: 8px 0;
-    background: white;
-    border: 1px solid black;
-    z-index: 1001;
-}
-
-.dropdown:hover > .dropdown-menu,
-.dropdown:focus-within > .dropdown-menu {
-    display: flex;
-}
-
-.dropdown-menu .dropmenu {
-    padding: 6px 12px;
-}
-
-#bts a {
-    text-decoration: none;
-    color:#5a189a;
-    list-style: none;
-}
-
-#straykids a {
-    text-decoration: none;
-    color:#8a2926;
-    list-style: none;
-}
-
-#enhypen a {
-    text-decoration: none;
-    color:#82a1b1;
-    list-style: none;
-}
-
-#lesserafim a {
-    text-decoration: none;
-    color:#86a3f9;
-    list-style: none;
-}
-
-#aespa a {
-    text-decoration: none;
-    color:#7d55bd;
-    list-style: none;
-}
-
-#illit a {
-    text-decoration: none;
-    color:#f1b8d9;
-    list-style: none;
+    height: 50px;
+    
 }
 
 main {
-    max-width: 1500px;
+    max-width: 900px;
     margin: 62px auto;
+    background-color: rgba(9, 2, 3, 0.70);
 }
 
 .home-layout {
@@ -155,31 +94,43 @@ main {
     background-color: #f1b8d9;
 }
 
-.mainlogo {
-    grid-row: 1 / 2;
-    grid-column: 1 / 2;
-    width: 320px;
-    max-width: 100%;
-    box-sizing: border-box;
-    padding: 10px;
-    margin: 17px 0;
+.title-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
 }
 
-.maintext {
-    grid-row: 1 / 2;
-    grid-column: 2 / 3;
+.title-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+}
+
+.enhypenlogo {
+    display: block;
+    flex: 0 0 150px;
+    width: 150px;
+    height: auto;
+    margin: 0;
+}
+
+.enhypen_title {
+    flex: 1 1 300px;
     min-width: 0;
-    margin: 27px;
-    padding: 20px;
-    background-color: #eaeff7;
-    border: 2px solid black;
-
+    font-family: 'enhatitle';
+    font-size: clamp(32px, 4vw, 48px);
+    color: #F4DCE0;
+    text-align: left;
+    margin: 0;
+    text-shadow: 0 0 5px #9E0B1C, 0 0 12px #9E0B1C, 2px 2px 7px #050101;
 }
 
-h1 {
-    font-size: 2.5rem;
-    margin-bottom: 20px;
-    text-align: left;
+.enhypen_text {
+    margin: 24px 0 0;
+    line-height: 1.6;
+    color: #F4DCE0;
+    font-family: 'enhatext';
 }
 
 .dropmenu {
@@ -207,6 +158,6 @@ h1 {
 
 
 footer {
-  background-color: #9ec0eb;
+  background-color: #4e080a;
   text-align: center;
 }

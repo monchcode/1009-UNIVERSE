@@ -13,7 +13,9 @@
         <div class="container"></div>
         <nav>
             <div class="navcontainer">
+                <a href="index.html">
                 <img class="navlogo" src="main page/logo2.0.png" alt="1009 UNIVERSE Logo">
+                </a>
             <ul class="button">
                 <li>
                     <a href="index.html">Home</a>
@@ -51,7 +53,112 @@
         </nav>
         <main>
             <div class="home-layout">
-                <div class="left-box"></div>
+                <div class="left-box">
+
+<div class="calendar">
+<!-- this script is provided by https://www.javascriptfreecode.com coded by: Kerixa Inc. -->    
+<script>
+// Begin
+monthnames = new Array(
+"January",
+"Februrary",
+"March",
+"April",
+"May",
+"June",
+"July",
+"August",
+"September",
+"October",
+"November",
+"Decemeber");
+var linkcount=0;
+function addlink(month, day, href) {
+var entry = new Array(3);
+entry[0] = month;
+entry[1] = day;
+entry[2] = href;
+this[linkcount++] = entry;
+}
+Array.prototype.addlink = addlink;
+linkdays = new Array();
+monthdays = new Array(12);
+monthdays[0]=31;
+monthdays[1]=28;
+monthdays[2]=31;
+monthdays[3]=30;
+monthdays[4]=31;
+monthdays[5]=30;
+monthdays[6]=31;
+monthdays[7]=31;
+monthdays[8]=30;
+monthdays[9]=31;
+monthdays[10]=30;
+monthdays[11]=31;
+todayDate=new Date();
+thismonth=todayDate.getMonth();
+thisdate=todayDate.getDate();
+thisyear=todayDate.getFullYear();
+if (((thisyear % 4 == 0) 
+&& !(thisyear % 100 == 0))
+||(thisyear % 400 == 0)) monthdays[1]++;
+startspaces=(new Date(thisyear, thismonth, 1).getDay() + 6) % 7;
+document.write("<table class='calendar-table'>");
+document.write("<tr><td colspan=7><strong>" 
++ monthnames[thismonth] + " " + thisyear 
++ "</strong></td></tr>");
+document.write("<tr>");
+document.write("<td align=center>M</td>");
+document.write("<td align=center>Tu</td>");
+document.write("<td align=center>W</td>");
+document.write("<td align=center>Th</td>");
+document.write("<td align=center>F</td>");
+document.write("<td align=center>Sa</td>");
+document.write("<td align=center>Su</td>");
+document.write("</tr>");
+document.write("<tr>");
+for (s=0;s<startspaces;s++) {
+document.write("<td> </td>");
+}
+count=1;
+while (count <= monthdays[thismonth]) {
+for (b = startspaces;b<7;b++) {
+linktrue=false;
+document.write("<td>");
+for (c=0;c<linkdays.length;c++) {
+if (linkdays[c] != null) {
+if ((linkdays[c][0]==thismonth + 1) && (linkdays[c][1]==count)) {
+document.write("<a href=\"" + linkdays[c][2] + "\">");
+linktrue=true;
+      }
+   }
+}
+if (count==thisdate) {
+document.write("<span class='calendar-today'><strong>");
+}
+if (count <= monthdays[thismonth]) {
+document.write(count);
+}
+else {
+document.write(" ");
+}
+if (count==thisdate) {
+document.write("</strong></span>");
+}
+if (linktrue)
+document.write("</a>");
+document.write("</td>");
+count++;
+}
+document.write("</tr>");
+document.write("<tr>");
+startspaces=0;
+}
+document.write("</table>");
+// End
+</script>
+</div>
+                </div>
                 <div class="maincontainer">
                     <img class="mainlogo" src="main page/heeseung.jpg" alt="creator logo">
                     <div class="maintext">
@@ -62,6 +169,8 @@
                     </div>
                 </div>
                 <div class="updates">
+                    <h4>12.12.2026</h4>
+                    <p>!!!!Вижте Enhypen страницата!!!!</p>
                     <h4>11.12.2026</h4>
                     <p>Need to add a working calendar, graphics and start enha page</p>
                 </div>

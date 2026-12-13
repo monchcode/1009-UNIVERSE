@@ -16,7 +16,7 @@ body {
     flex-direction: column;
     
 }
-header, nav, main, footer {
+header, nav, footer {
     border:solid 2px black;
 }
 
@@ -147,22 +147,42 @@ main {
     border: 2px solid black;
 }
 
+.calendar-table {
+    width: 100%;
+    margin: 0 auto;
+    border: 2px solid black;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background-color: white;
+}
+
+.calendar-table td {
+    border: 1px solid black;
+    padding: 2px;
+    text-align: center;
+}
+
+.calendar-today {
+    color: #f1b8d9;
+}
+
 .maincontainer {
     display: grid;
     grid-column: 2 / 3;
     grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
     gap: 10px;
     background-color: #f1b8d9;
+    border: 2px solid black;
 }
 
 .mainlogo {
     grid-row: 1 / 2;
     grid-column: 1 / 2;
-    width: 320px;
+    width: 300px;
     max-width: 100%;
     box-sizing: border-box;
     padding: 10px;
-    margin: 17px 0;
+    margin: 17px 17px;
 }
 
 .maintext {
