@@ -1,0 +1,66 @@
+html {
+    cursor: url("enha%20main/enhacursor1-32.png") 16 16, auto;
+}
+
+body {
+  margin: 0;
+  background-image: url("skz%20main/skz%20main.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  color: black;
+  font-family: 'DotGothic16', monospace;
+}
+
+.maincontainer {
+    max-width: 1000px;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #495057;
+}
+
+header, main, footer {
+    border: solid 2px black;
+}
+
+header {
+    height: 50px;
+    margin-top: 0;
+    background-color: #495057;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    color: white;
+}
+
+.headercontainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.navlogo {
+    position: relative;
+    height: 50px;
+}
+
+main {
+    max-width: 900px;
+    margin: 62px auto;
+    background-color: rgba(9, 2, 3, 0.70);
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    text-align: center;
+}
+
+footer {
+    background-color: #495057;
+    text-align: center;
+}
