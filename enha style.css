@@ -4,7 +4,7 @@
 }
 @font-face {
     font-family: 'enhatext';
-    src: url('enha%20main/KIN668.TTF') format('truetype');
+    src: url('enha%20main/AppleGaramond.ttf') format('truetype');
 }
 html {
     cursor: url("enha%20main/enhacursor1-32.png") 16 16, auto;
@@ -64,7 +64,7 @@ nav a:visited {
 
 main {
     max-width: 900px;
-    margin: 62px auto;
+    margin: 20px auto 0;
     background-color: rgba(9, 2, 3, 0.70);
 }
 
@@ -97,7 +97,7 @@ main {
 .title-container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 24px;
+    padding: 24px 24px 0;
 }
 
 .title-header {
@@ -131,6 +131,21 @@ main {
     line-height: 1.6;
     color: #F4DCE0;
     font-family: 'enhatext';
+    word-spacing: 5px;
+    font-size: clamp(16px, 2vw, 21px);
+}
+
+.enhaot7 {
+    display: block;
+    max-width: 1000px;
+    height: 400px;
+    margin: 0 auto;
+    border: 2px solid black;
+}
+
+.enhaot7-container {
+    max-width: 900px;
+    margin: 20px auto 62px;
 }
 
 .dropmenu {
@@ -144,14 +159,6 @@ main {
     background-color: #eaeff7;
 }
 
-.updates {
-    grid-column: 3 / 4;
-    min-width: 0;
-    margin: 0px 0;
-    padding: 20px;
-    background-color: #eaeff7;
-    border: 2px solid black;
-}
 
 /* updates frame */
 
